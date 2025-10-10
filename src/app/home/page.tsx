@@ -1,7 +1,5 @@
 import styles from './page.home.module.scss'
 import { Header } from './components/header'
-import Image from 'next/image'
-import Imagee from '@/public/tongue.jpg'
 
 
 export default function Home() {
