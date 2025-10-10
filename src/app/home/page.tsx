@@ -12,7 +12,6 @@ export default function Home() {
       <div>
       <Header />
         <h1>Home</h1>
-        <Image src={Imagee} alt="Imagee" />
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto <br></br>repudiandae dolores illum inventore, delectus, consequatur commodi maxime, tempore eos sequi iste est. Iste iusto iure accusamus, sequi error neque magni!</p>
       </div>
     </main>

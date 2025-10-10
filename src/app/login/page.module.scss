@@ -1,33 +1,26 @@
 .container {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  aspect-ratio: 16/9;
   width: 100dvw;
-  height: 100dvh;
-  padding: 0;
+  min-height: 100dvh;
   background-image: url("/backgroundImage.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  overflow: auto;
 
   .login {
-    aspect-ratio: 16/9;
-    width: 560px;
-    height: 700px;
+    width: 100%;
+    max-width: 560px;
+    max-height: 700px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
     background-color: color-mix(in srgb, var(--color2-light) 99%, transparent);
     border-radius: 20px;
+    box-sizing: border-box;
 
     span {
       font-size: 20px;
@@ -105,7 +98,7 @@
       font-size: 20px;
       color: black;
       text-align: center;
-      margin-bottom: 0rem;
+      margin-bottom: 4px;
 
       a {
         color: var(--color5-dark);

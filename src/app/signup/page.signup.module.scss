@@ -1,25 +1,19 @@
 .container {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  height: 100%;
-  padding: 0;
+  width: 100dvw;
+  min-height: 100dvh;
   background-image: url("/backgroundImage.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  overflow: auto;
   
   .SignupPage {
-  width: 560px;
-  height: 700px;
+  width: 100%;
+  max-width: 560px;
+  max-height: 700px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -84,13 +78,14 @@
         width: 85%;
         height: 50px;
         background-color: var(--color5-dark);
-        color: white;
+        color: rgb(255, 255, 255);
         font-size: 22px;
         border: none;
         border-radius: 8px;
         cursor: pointer;
         margin: 0 auto;
         transition: all 0.3s ease;
+        margin-bottom: 1.2rem;
         }
       button:hover{
         transform: scale(1.01);
